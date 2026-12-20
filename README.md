@@ -1,2 +1,2 @@
-# ElanMust_GFLOer
+# elanmust-GFLOer
 Elan Must — Sovereign Digital Identity
